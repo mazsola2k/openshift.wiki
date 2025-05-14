@@ -8,3 +8,5 @@ Select Local Agent-based / CLI-based option
 
 ![image](https://github.com/user-attachments/assets/e7dd3c1a-fb93-4f89-bc9d-5aca4c362e99)
 
+![image](https://github.com/user-attachments/assets/d394a2c7-b0bb-4822-9ce9-9bd75fa70b11)
+
