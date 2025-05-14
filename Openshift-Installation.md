@@ -1,0 +1,8 @@
+SNO (Single Node Openshift Installation)
+
+Plese navigate to https://console.redhat.com/openshift/install/metal
+
+Select Local Agent-based / CLI-based option
+
+![image](https://github.com/user-attachments/assets/e7dd3c1a-fb93-4f89-bc9d-5aca4c362e99)
+
