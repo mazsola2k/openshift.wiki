@@ -21,19 +21,12 @@ tar -xvzf oc.tar.gz
 sudo mv -t /usr/local/bin/ oc kubectl
 
 create install-config.yaml
- 
-`apiVersion: v1`
-
+ `apiVersion: v1`
 `baseDomain: modernhackers.com`
-
 `compute:`
-
 `- architecture: amd64`
-
   `hyperthreading: Enabled`
-
   `name: worker`
-
   `replicas: 0`
 `controlPlane:`
   `architecture: amd64`
