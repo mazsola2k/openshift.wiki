@@ -131,9 +131,12 @@ https://console-openshift-console.apps.<nodename>.domain.com / kubeadmin and und
 
 Display Token and connect from CLI:
 
-oc login --token=sha256~TOKEN --server=https://api.openshift.modernhackers.com:6443
+**oc login **--token=sha256~TOKEN --server=https://api.openshift.modernhackers.com:6443
 
+**oc cluster-info**
+Kubernetes control plane is running at https://api.openshift.modernhackers.com:6443
 
+To further debug and diagnose cluster problems, use 'kubectl cluster-info dump'.
 
 
 
