@@ -81,40 +81,74 @@ ssh-keygen -t rsa -b 4096 -C "your_email@example.com"
 
 **agent-config.yaml**
 
-apiVersion: v1beta1
-kind: AgentConfig
-metadata:
-  name: openshift-cluster
-rendezvousIP: 192.168.128.130
-hosts:
-  - hostname: openshift
-    interfaces:
-      - name: eno1
-        macAddress: 00:0c:29:18:a7:c3
-    rootDeviceHints:
-      deviceName: /dev/nvme0n1
-    networkConfig:
-      interfaces:
-        - name: eno1
-          type: ethernet
-          state: up
-          mac-address: 00:0c:29:18:a7:c3
-          ipv4:
-            enabled: true
-            address:
-              - ip: 192.168.128.130
-                prefix-length: 24
-            dhcp: false
-      dns-resolver:
-        config:
-          server:
-            - 192.168.128.2
-      routes:
-        config:
-          - destination: 0.0.0.0/0
-            next-hop-address: 192.168.128.2
-            next-hop-interface: eno1
-            table-id: 254
+`apiVersion: v1beta1`
+
+`kind: AgentConfig`
+
+`metadata:`
+
+  `name: openshift-cluster`
+
+`rendezvousIP: 192.168.128.130`
+
+`hosts:`
+
+  `- hostname: openshift`
+
+    `interfaces:`
+
+      `- name: eno1`
+
+        `macAddress: 00:0c:29:18:a7:c3`
+
+    `rootDeviceHints:`
+
+      `deviceName: /dev/nvme0n1`
+
+    `networkConfig:`
+
+      `interfaces:`
+
+        `- name: eno1`
+
+          `type: ethernet`
+
+          `state: up`
+
+          `mac-address: 00:0c:29:18:a7:c3`
+
+          `ipv4:`
+
+            `enabled: true`
+
+            `address:`
+
+              `- ip: 192.168.128.130`
+
+                `prefix-length: 24`
+
+            `dhcp: false`
+
+      `dns-resolver:`
+
+        `config:`
+
+          `server:`
+
+            `- 192.168.128.2`
+
+      `routes:`
+
+        `config:`
+
+          `- destination: 0.0.0.0/0`
+
+            `next-hop-address: 192.168.128.2`
+
+            `next-hop-interface: eno1`
+
+            `table-id: 254`
+
  
 ./openshift-install agent create image
 
