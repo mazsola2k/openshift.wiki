@@ -18,4 +18,7 @@ curl -k https://mirror.openshift.com/pub/openshift-v4/clients/ocp/$OCP_VERSION/o
 curl -k https://mirror.openshift.com/pub/openshift-v4/clients/ocp/4.11.1/openshift-client-linux.tar.gz -o oc.tar.gz
 tar -xvzf oc.tar.gz
 
+sudo mv -t /usr/local/bin/ oc kubectl
+
+
 
