@@ -12,6 +12,11 @@ Select Local Agent-based / CLI-based option
 
 ![image](https://github.com/user-attachments/assets/d394a2c7-b0bb-4822-9ce9-9bd75fa70b11)
 
+Recommended: Run the Openshift SNO Installation Ansible playbook:
+https://github.com/mazsola2k/openshift/blob/main/openshift-sno-install.yaml
+
+If you do not want to run the playbook, you can do manually like below:
+
 https://mirror.openshift.com/pub/openshift-v4/x86_64/clients/ocp/stable/openshift-install-linux.tar.gz
 
 tar  -xvzf openshift-install-linux.tar.gz
