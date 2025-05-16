@@ -20,5 +20,36 @@ tar -xvzf oc.tar.gz
 
 sudo mv -t /usr/local/bin/ oc kubectl
 
+create install-config.yaml
+
+`apiVersion: v1`
+`baseDomain: modernhackers.com`
+`compute:`
+`- architecture: amd64`
+  `hyperthreading: Enabled`
+  `name: worker`
+  `replicas: 0`
+`controlPlane:`
+  `architecture: amd64`
+  `hyperthreading: Enabled`
+  `name: openshift`
+  `replicas: 1`
+`metadata:`
+  `name: openshift`
+`networking:`
+  `clusterNetwork:`
+  `- cidr: 10.128.0.0/14`
+    `hostPrefix: 23`
+  `machineNetwork:`
+  `- cidr: 192.168.128.0/24`
+  `networkType: OVNKubernetes `
+  `serviceNetwork:`
+  `- 172.30.0.0/16`
+`platform:`
+  `none: {}`
+`pullSecret: 'hash'`
+`sshKey: |`
+  `ssh-rsa hash`
+ 
 
 
