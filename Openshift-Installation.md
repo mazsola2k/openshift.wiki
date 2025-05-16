@@ -124,6 +124,10 @@ agent.x86_64.iso
 You can find the kubeadminb password in the 'auth' folder created by openshift-install script:
 **auth/kubeadmin-password** 
 
+This will be needed only after the unattanded agent based installation completed.
+
+Bootup with the ISO to VM or Baremetal and let the installer to run (between 1 hours to 2-3 hours in case of vm)
+
 Connect from Web GUI to get a token:
 https://console-openshift-console.apps.<nodename>.domain.com / kubeadmin and under Copy login command
 
