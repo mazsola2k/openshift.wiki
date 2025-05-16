@@ -25,6 +25,12 @@ sudo mv -t /usr/local/bin/ oc kubectl
 **Generate RSA key:**
 ssh-keygen -t rsa -b 4096 -C "your_email@example.com"
 
+sudo dnf install -y python3 python3-pip
+
+pip install --upgrade pip
+
+pip install ansible
+
 **install-config.yaml**
 
 `apiVersion: v1`
