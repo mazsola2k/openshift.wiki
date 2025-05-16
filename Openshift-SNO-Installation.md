@@ -2,6 +2,10 @@ SNO (Single Node Openshift Installation)
 
 pre-requisite: install a free developer access @ http://developer.redhat.com
 
+Recommended: Run the fully automated Openshift SNO Installation Ansible playbook: https://github.com/mazsola2k/openshift/blob/main/openshift-sno-install.yaml
+
+Only - if you do not want to run the playbook, you can do manually like below:
+
 Plese navigate to https://console.redhat.com/openshift/install/metal
 
 Select Local Agent-based / CLI-based option
