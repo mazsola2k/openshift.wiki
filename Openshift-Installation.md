@@ -1,5 +1,7 @@
 SNO (Single Node Openshift Installation)
 
+pre-requisite: install a free developer access @ http://developer.redhat.com
+
 Plese navigate to https://console.redhat.com/openshift/install/metal
 
 Select Local Agent-based / CLI-based option
