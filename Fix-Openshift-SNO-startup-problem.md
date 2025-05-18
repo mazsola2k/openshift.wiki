@@ -23,16 +23,21 @@ Steps for debug:
 Check the SNO node status:
 
 `[root@openshift-worker core]# oc get nodes`
+
 `NAME               STATUS     ROLES                         AGE   VERSION`
+
 `openshift-worker   NotReady   control-plane,master,worker   46h   v1.31.8`
 
-`[root@openshift core]# **oc get pods -n openshift-ingress -owide**`
+`[root@openshift core]# oc get pods -n openshift-ingress -owide`
+
 `NAME                              READY   STATUS    RESTARTS   AGE   IP       NODE     NOMINATED NODE   READINESS GATES`
+
 `router-default-5df8d99fbb-n54fb   **0/1     Pending **  0          19h   <none>   <none>   <none>           <none>`
 
 Mandatory steps:
 
 `[root@openshift core]# oc adm uncordon openshift`
+
 `node/openshift uncordoned`
 
 After the Openshift startup continues:
