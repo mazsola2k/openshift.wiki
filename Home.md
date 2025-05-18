@@ -1,1 +1,1 @@
-Welcome to the openshift wiki!
+Please select from the Wiki Menu
