@@ -26,7 +26,7 @@ Check the SNO node status:
 
 `NAME               STATUS     ROLES                         AGE   VERSION`
 
-`openshift-worker   NotReady   control-plane,master,worker   46h   v1.31.8`
+`openshift NotReady   control-plane,master,worker   46h   v1.31.8`
 
 `[root@openshift core]# oc get pods -n openshift-ingress -owide`
 
