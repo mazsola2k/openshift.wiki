@@ -15,8 +15,6 @@ oc get csr
 
 Steps for debug:
 
-oc get pods -n openshift-ingress -owide
-
 `[root@openshift core]# **oc get pods -n openshift-ingress -owide**`
 `NAME                              READY   STATUS    RESTARTS   AGE   IP       NODE     NOMINATED NODE   READINESS GATES`
 `router-default-5df8d99fbb-n54fb   **0/1     Pending **  0          19h   <none>   <none>   <none>           <none>`
@@ -37,7 +35,9 @@ Mandatory steps:
 `oc describe pod -n openshift-ingress router-default-5df8d99fbb-n54fb`
 
 
-`oc get pods -n openshift-ingress -l ingresscontroller.operator.openshift.io/deployment-ingresscontroller=default -o wide`
+`[root@openshift core]# oc get pods -n openshift-ingress -owide`
+`NAME                              READY   STATUS    RESTARTS      AGE   IP                NODE        NOMINATED NODE   READINESS GATES`
+`router-default-5df8d99fbb-n54fb   1/1     Running   1 (33m ago)   20h   192.168.128.130   openshift   <none>           <none>`
 
 
 
