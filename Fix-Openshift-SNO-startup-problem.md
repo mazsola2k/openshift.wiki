@@ -46,7 +46,11 @@ After the Openshift startup continues:
 
 `oc get clusteroperators`
 
-`oc describe node openshift | grep -i taint**`
+`[root@openshift-worker core]# oc describe node openshift | grep -i taint**`
+
+`Taints:             node.kubernetes.io/unreachable:NoSchedule`
+
+  `Container Runtime Version:                        cri-o://1.31.8-3.rhaos4.18.gitf0f6e96.el9`
 
 `oc describe pod -n openshift-ingress router-default-5df8d99fbb-n54fb`
 
