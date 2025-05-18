@@ -22,6 +22,8 @@ Steps for debug:
 
 Check the SNO node status:
 
+`[root@openshift-worker core]# oc get nodes`
+
 `NAME               STATUS     ROLES                         AGE   VERSION`
 
 `openshift-worker   NotReady   control-plane,master,worker   46h   v1.31.8`
