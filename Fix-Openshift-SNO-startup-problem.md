@@ -358,7 +358,7 @@ body: [-]backend-http failed: reason withheld
 healthz check failed
   Warning  Unhealthy  7m16s (x6 over 7m20s)  kubelet  Startup probe failed: HTTP probe failed with statuscode: 500
 
-`[root@openshift core]# oc get pods -n openshift-ingress -l ingresscontroller.operator.openshift.io/deployment-ingresscontroller=default -o wide`
+[root@openshift core]#** oc get pods -n openshift-ingress -l ingresscontroller.operator.openshift.io/deployment-ingresscontroller=default -o wide**
 
 `NAME                              READY   STATUS    RESTARTS        AGE   IP                NODE        NOMINATED NODE   READINESS GATES`
 `router-default-5df8d99fbb-n54fb   1/1     Running   1 (7m13s ago)   19h   192.168.128.130   openshift   <none>           <none>`
