@@ -52,12 +52,7 @@ After the Openshift startup continues:
 
   `Container Runtime Version:                        cri-o://1.31.8-3.rhaos4.18.gitf0f6e96.el9`
 
-`oc describe pod -n openshift-ingress router-default-5df8d99fbb-n54fb`
 
-
-`[root@openshift core]# oc get pods -n openshift-ingress -owide`
-`NAME                              READY   STATUS    RESTARTS      AGE   IP                NODE        NOMINATED NODE   READINESS GATES`
-`router-default-5df8d99fbb-n54fb   1/1     Running   1 (33m ago)   20h   192.168.128.130   openshift   <none>           <none>`
 
 
 
