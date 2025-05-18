@@ -6,6 +6,8 @@ Let's review some recovery steps:
 
 `ssh core@host.domain.com`
 
+`sudo bash`
+
 By default within the openshift host the oc client won't work until you setup the location for the kubeconfig:
 
 `export KUBECONFIG=/etc/kubernetes/static-pod-resources/kube-apiserver-certs/secrets/node-kubeconfigs/lb-int.kubeconfig`
