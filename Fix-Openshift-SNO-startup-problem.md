@@ -1,5 +1,7 @@
 You may encountered that intalled Openshift stable-4.18 either through assisted install method your own cli agent method - openshift worked well until the first restart. Regardless you gracefully restart or accuidentally, the current Openshift SNO not starting up.
 
+![image](https://github.com/user-attachments/assets/3dec9c8f-2d8b-4310-9117-d34b13040838)
+
 Let's review some recovery steps:
 
 `ssh core@host.domain.com`
