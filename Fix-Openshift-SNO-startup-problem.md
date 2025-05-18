@@ -27,6 +27,8 @@ Mandatory steps:
 `[root@openshift core]# oc adm uncordon openshift`
 `node/openshift uncordoned`
 
+After the Openshift startup continues:
+
 `oc get nodes`
 
 `oc get clusteroperators`
