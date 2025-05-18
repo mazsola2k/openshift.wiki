@@ -53,6 +53,14 @@ After the Openshift startup continues:
   `Container Runtime Version:                        cri-o://1.31.8-3.rhaos4.18.gitf0f6e96.el9`
 
 
+systemctl status kubelet
+
+journalctl -u kubelet -n 50
+
+![image](https://github.com/user-attachments/assets/840cae89-b36c-4c01-9815-ace90d58b8be)
+
+
+
 
 
 
