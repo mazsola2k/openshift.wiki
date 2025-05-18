@@ -35,8 +35,6 @@ Mandatory steps:
 
 `oc describe pod -n openshift-ingress router-default-5df8d99fbb-n54fb`
 
-`oc describe pod -n openshift-ingress router-default-5df8d99fbb-n54fb`
-
 
 `[root@openshift core]# oc get pods -n openshift-ingress -owide`
 `NAME                              READY   STATUS    RESTARTS      AGE   IP                NODE        NOMINATED NODE   READINESS GATES`
