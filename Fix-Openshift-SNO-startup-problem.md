@@ -13,10 +13,14 @@ By default within the openshift host the oc client won't work until you setup th
 `export KUBECONFIG=/etc/kubernetes/static-pod-resources/kube-apiserver-certs/secrets/node-kubeconfigs/lb-int.kubeconfig`
 
 Optional chekcs:
-oc get nodes
-oc get csr
-oc get csr --no-headers | awk '/Pending/ && /kubelet-serving/ {print $1}' | xargs -n1 oc adm certificate approve
-oc get csr
+`oc get nodes`
+
+`oc get csr`
+
+`oc get csr --no-headers | awk '/Pending/ && /kubelet-serving/ {print }' | xargs -n1 oc adm certificate approve`
+
+`oc get csr`
+
 
 Steps for debug:
 
