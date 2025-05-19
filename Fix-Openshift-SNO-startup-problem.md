@@ -13,7 +13,6 @@ By default within the openshift host the oc client won't work until you setup th
 `export KUBECONFIG=/etc/kubernetes/static-pod-resources/kube-apiserver-certs/secrets/node-kubeconfigs/lb-int.kubeconfig`
 
 Optional chekcs:
-`oc get nodes`
 
 `oc get csr`
 
