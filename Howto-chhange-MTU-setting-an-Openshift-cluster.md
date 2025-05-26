@@ -24,3 +24,18 @@ oc patch Network.operator.openshift.io cluster --type=merge \
           \"machine\":{\"to\":9001}
         }}}}"
 ```
+and do again:
+
+```bash
+target_mtu=1200
+oc patch network.operator.openshift.io/cluster --type=merge \
+  --patch "{
+    \"spec\":{
+      \"migration\":null,
+      \"defaultNetwork\":{
+        \"ovnKubernetesConfig\":{\"mtu\":${target_mtu}}
+        }}}"
+```
+
+Reboot the Openshift cluster and delete / create new pod for testing
+Should see now MTU set for Openshift host interfaces and POD inner interface as well
