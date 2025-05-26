@@ -6,6 +6,7 @@ You may run into this issue, that is why you browsing this page:
 oc get Network.operator.openshift.io cluster -o yaml
 oc get Network.operator.openshift.io cluster -o jsonpath='{.spec.defaultNetwork.ovnKubernetesConfig.mtu}{"\n"}'
 oc get network.config/cluster -o jsonpath='{.status.clusterNetworkMTU}{"\n"}'
+```
 
 Change MTU
 
@@ -22,4 +23,4 @@ oc patch Network.operator.openshift.io cluster --type=merge \
           },
           \"machine\":{\"to\":9001}
         }}}}"
-
+```
