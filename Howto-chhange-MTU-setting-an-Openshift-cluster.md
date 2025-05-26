@@ -13,9 +13,9 @@
 
 `target_mtu=1200`  
 `oc patch Network.operator.openshift.io cluster --type=merge \`  
-  `--patch "{`<br>
-    `\"spec\":{`<br>
-      `\"migration\":{`<br>
+  `--patch "{`  
+    `\"spec\":{`  
+      `\"migration\":{`  
         `\"mtu\":{`<br>
           `\"network\":{`<br>
             `\"from\":$(oc get network.config.openshift.io/cluster --output=jsonpath={.status.clusterNetworkMTU}),`<br>
