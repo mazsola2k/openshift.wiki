@@ -11,8 +11,8 @@
 
 **Change MTU**
 
+```bash
 `target_mtu=1200`  
-```json
 `oc patch Network.operator.openshift.io cluster --type=merge \`  
   `--patch "{`  
     `\"spec\":{`  
