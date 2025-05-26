@@ -11,8 +11,8 @@
 
 **Change MTU**
 
-`target_mtu=1200`<br>
-`oc patch Network.operator.openshift.io cluster --type=merge \`<br>
+`target_mtu=1200`  
+`oc patch Network.operator.openshift.io cluster --type=merge \`  
   `--patch "{`<br>
     `\"spec\":{`<br>
       `\"migration\":{`<br>
