@@ -49,8 +49,9 @@ After the Openshift startup continues:
 
 `oc get clusteroperators`
 
+
+
 ```bash
-> done
 [root@openshift-worker core]# oc get csr
 NAME        AGE     SIGNERNAME                                    REQUESTOR                                                                   REQUESTEDDURATION   CONDITION
 csr-4b5ws   4h38m   kubernetes.io/kube-apiserver-client-kubelet   system:serviceaccount:openshift-machine-config-operator:node-bootstrapper   <none>              Pending
@@ -69,6 +70,12 @@ csr-vc8lt   15h     kubernetes.io/kube-apiserver-client-kubelet   system:service
 csr-vhz4s   14h     kubernetes.io/kube-apiserver-client-kubelet   system:serviceaccount:openshift-machine-config-operator:node-bootstrapper   <none>              Pending
 csr-zwf9t   14h     kubernetes.io/kube-apiserver-client-kubelet   system:serviceaccount:openshift-machine-config-operator:node-bootstrapper   <none>              Pending
 ```
+```bash
+[root@openshift-worker core]# oc get csr --no-headers | awk '/Pending/ && /kube-apiserver-client-kubelet/ {print $1}' | while read csr; do
+>   [ -n "$csr" ] && oc adm certificate approve "$csr"
+> done
+```
+
 
 
 
